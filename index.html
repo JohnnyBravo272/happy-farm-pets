@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Happy Farm Pets 🦆🐔</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Happy Farm Pets 🦆🐔</h1>
+<p>Choose your new feathered friends!</p>
+
+<div class="animal-card">
+    <h2>Duck</h2>
+    <img src="images/duck.jpg" alt="Duck" class="animal-img">
+    <p>Price: $15</p>
+    <label for="duckQty">How many ducks?</label>
+    <input type="number" id="duckQty" value="0" min="0">
+</div>
+
+<div class="animal-card">
+    <h2>Chicken</h2>
+    <img src="images/chicken.jpg" alt="Chicken" class="animal-img">
+    <p>Price: $20</p>
+    <label for="chickenQty">How many chickens?</label>
+    <input type="number" id="chickenQty" value="0" min="0">
+</div>
+
+<br>
+<button id="calcBtn">Calculate Total</button>
+
+<p id="result">Total price will appear here</p>
+
+<script src="script.js"></script>
+</body>
+</html>

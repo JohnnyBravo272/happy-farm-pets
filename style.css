@@ -1,0 +1,76 @@
+/* Overall page styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff8e7; /* soft warm background */
+    color: #333;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Page header */
+h1 {
+    color: #ff6f61; /* cheerful pinkish color */
+    margin-bottom: 10px;
+}
+
+/* Paragraph styling */
+p {
+    font-size: 1.1em;
+}
+
+/* Animal card styling */
+.animal-card {
+    display: inline-block;
+    width: 220px;
+    margin: 15px;
+    padding: 15px;
+    background-color: #f0f8ff; /* light blue background for cards */
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    transition: transform 0.2s;
+}
+
+.animal-card:hover {
+    transform: scale(1.05); /* nice hover effect */
+}
+
+/* Images */
+.animal-img {
+    width: 200px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+/* Input field styling */
+input[type=number] {
+    width: 60px;
+    padding: 5px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* Button styling */
+button {
+    padding: 10px 20px;
+    font-size: 1em;
+    border: none;
+    border-radius: 10px;
+    background-color: #ff6f61;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #e05550;
+}
+
+/* Result text */
+#result {
+    font-weight: bold;
+    margin-top: 20px;
+    font-size: 1.2em;
+}
